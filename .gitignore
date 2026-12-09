@@ -1,0 +1,7 @@
+data/
+!data/.gitkeep
+config/private_terms.txt
+dashboard/index.html
+__pycache__/
+*.pyc
+.env

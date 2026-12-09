@@ -1,0 +1,24 @@
+{
+  "learner_id": "learner-001",
+  "display_name": "Learner",
+  "native_language": "vi",
+  "self_reported_level": "B2+",
+  "target_level": "C1",
+  "daily_minutes": 60,
+  "focus": ["daily_english", "business_english"],
+  "modes": ["chat", "voice"],
+  "correction_style": "delayed",
+  "cycle_days": 90,
+  "cycle_start": null,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "professional_scenarios": [
+    "international_meetings",
+    "project_management",
+    "software_dev_communication",
+    "vendor_negotiation",
+    "ecommerce_shopify",
+    "martech",
+    "ai_automation",
+    "presentations_reporting"
+  ]
+}
